@@ -5,7 +5,7 @@
 - User can edit existing messages and update the chat within a given time
 - User can delete existing messages from a chat within a given time (unsend)
 
-### Snake Game
+### Games
 
 - User can get all active games to populate the game list and select one to play
 - User can create a new game and invite other users to play
