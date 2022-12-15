@@ -1,3 +1,6 @@
+## Database Schema
+
+
 ## USER AUTHENTICATION/AUTHORIZATION
 
 ### All endpoints that require authentication
