@@ -1,6 +1,4 @@
-## Messages
-
-### All endpoints that require authentication
+### Messages
 
 - Request: endpoints that require authentication
 - Error Response: Require authentication
