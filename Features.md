@@ -1,8 +1,6 @@
 ### Messages
 
-- Request: endpoints that require authentication
-- Error Response: Require authentication
-
-  - Status Code: 401
-  - Headers:
-    - Content-Type: application/json
+- User can get messages
+- User can create new messages
+- User can edit messages
+- User can delete messages
