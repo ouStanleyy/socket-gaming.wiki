@@ -246,17 +246,17 @@ user's information.
     }
     ```
 
-## POSTS
+## ROOMS
 
-### Get all Posts
+### Get all Rooms of the Current User
 
-Returns all posts.
+Returns all rooms of the current user.
 
 - Require Authentication: true
 - Request
 
   - Method: GET
-  - URL: /api/posts
+  - URL: /api/rooms
   - Body: none
 
 - Successful Response
@@ -268,22 +268,21 @@ Returns all posts.
 
     ```json
     {
-      "Posts": [
+      "Rooms": [
         {
           "id": 1,
-          "user_id": 1,
-          "preview_media": {
-            "url": "image url",
+          "user": {
+            "id": 2,
+            "user_name": "Test_User",
+            "is_online": True
           },
-          "num_of_media": 1
-        },
-        {
-          "id": 2,
-          "user_id": 2,
-          "preview_media": {
-            "url": "video url",
-          },
-          "num_of_media": 1
+          "messages": [{
+            "id": 1,
+            "user_id": 2,
+            "room_id": 1,
+            "message": "message",
+            "time_sent": "2022-12-15 20:00:00"
+          }]
         }
       ]
     }
