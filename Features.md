@@ -1,4 +1,4 @@
-### Messages
+## Messages
 
 - User can get messages
 - User can create new messages
