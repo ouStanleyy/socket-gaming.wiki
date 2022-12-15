@@ -1,5 +1,3 @@
-# Features
-
 ## Messages
 
 ### All endpoints that require authentication
