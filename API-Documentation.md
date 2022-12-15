@@ -1,4 +1,4 @@
-## Database Schema
+## DATABASE SCHEMA
 
 ![socket-gaming](https://user-images.githubusercontent.com/97637598/207757495-ddcaf093-34ff-415e-b969-50d4896324cf.png)
 
