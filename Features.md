@@ -1,4 +1,4 @@
-##% Messages
+### Messages
 
 - User can get all messages to populate the chat history and receive new messages from other users
 - User can create new messages and directly send them to another user
